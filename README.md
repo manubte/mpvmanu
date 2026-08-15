@@ -1,0 +1,1 @@
+mpv con algunas config
